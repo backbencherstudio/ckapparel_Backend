@@ -1,3 +1,4 @@
+import './polyfills';
 import { NestFactory } from '@nestjs/core';
 // Load .env into process.env early so bootstrap config functions (appConfig) see them
 import 'dotenv/config';

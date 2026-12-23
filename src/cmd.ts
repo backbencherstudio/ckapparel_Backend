@@ -1,4 +1,5 @@
 // external imports
+import './polyfills';
 import { Module } from '@nestjs/common';
 import { CommandFactory } from 'nest-commander';
 // internal imports
